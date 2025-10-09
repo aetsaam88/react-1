@@ -1,9 +1,12 @@
 import React, { useState, useEffect } from "react";
+import img1 from "../assets/img_1.jpg.webp";
+import img2 from "../assets/img_2.jpg.webp";
+import img3 from "../assets/img_3.jpg.webp";
 
 const slides = [
-  { image: "./assets/img_1.jpg.webp", title: "Find Your Dream Home", subtitle: "Luxury Apartments & Villas" },
-  { image: "./assets/img_2.jpg.webp", title: "Modern Living", subtitle: "Comfort & Elegance" },
-  { image: "./assets/img_3.jpg.webp", title: "Trusted Property Experts", subtitle: "Buy, Sell or Rent" },
+  { image: img1, title: "Find Your Dream Home", subtitle: "Luxury Apartments & Villas" },
+  { image: img2, title: "Modern Living", subtitle: "Comfort & Elegance" },
+  { image: img3, title: "Trusted Property Experts", subtitle: "Buy, Sell or Rent" },
 ];
 
 const HeroSlider = () => {
@@ -41,4 +44,3 @@ const HeroSlider = () => {
 };
 
 export default HeroSlider;
-

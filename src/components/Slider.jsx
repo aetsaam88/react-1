@@ -1,15 +1,17 @@
 import React, { useState, useEffect } from "react";
 import "../index.css";
+import img1 from "../assets/person_1.jpg.webp";
+import img3 from "../assets/person_3.jpg.webp";
 
 const slides = [
   {
-    image: "./assets/person_1.jpg.webp",
+    image: img1,
     status: "FOR RENT",
     title: "871 CRENSHAW BLVD",
     price: "$2,250,500",
   },
   {
-    image: "./assets/person_3.jpg.webp",
+    image: img3,
     status: "FOR SALE",
     title: "Modern Apartment",
     price: "$1,800,000",

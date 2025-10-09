@@ -19,7 +19,7 @@ const Footer = () => (
       </div>
 
       <div className="footer-section socials">
-        <h2>Follow Us</h2>
+        <h2>Follow Us</h2><br />
         <a href="#"><i className="fa-brands fa-twitter"></i></a>
         <a href="#"><i className="fa-brands fa-linkedin"></i></a>
         <a href="#"><i className="fa-brands fa-facebook-f"></i></a>
